@@ -17,7 +17,6 @@ x-scheme-handler/http=librewolf.desktop
 x-scheme-handler/https=librewolf.desktop
 x-scheme-handler/about=librewolf.desktop
 x-scheme-handler/unknown=librewolf.desktop
-
 application/bzip2=engrampa.desktop
 application/gzip=engrampa.desktop
 application/vnd.rar=engrampa.desktop
@@ -43,7 +42,7 @@ application/x-xz-compressed-tar=engrampa.desktop
 application/x-zstd-compressed-tar=engrampa.desktop
 application/zip=engrampa.desktop
 application/zstd=engrampa.desktop
-inode/directory=pcmanfm.desktop
+inode/directory=thunar.desktop
 
 [Added Associations]
 video/x-matroska=mpv.desktop;
