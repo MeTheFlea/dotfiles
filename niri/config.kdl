@@ -33,8 +33,7 @@ window-rule {
 }
 window-rule {
     match app-id="^librewolf.webapp-"
-    // does not exist
-    // open-windowed-fullscreen true
+    open-windowed-fullscreen true
 }
 workspace "main"
 workspace "chat"
