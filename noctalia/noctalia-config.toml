@@ -109,7 +109,7 @@ undo_hook = "bash '{{ config_dir }}/niri/undo.sh'"
 
 [wallpaper]
 directory = "/home/martin/Sync/Wallpapers"
-transition_on_startup = true
+transition_on_startup = false
 
     [wallpaper.automation]
     enabled = true
